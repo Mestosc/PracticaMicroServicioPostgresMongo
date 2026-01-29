@@ -1,0 +1,25 @@
+[ {
+  "idPelicula" : null,
+  "titulo" : "Pelicula 2",
+  "xenero" : null,
+  "ano" : 2026,
+  "actores" : [ {
+    "idActor" : 2,
+    "nome" : "Actor 2",
+    "apelidos" : "Apellido 2",
+    "nacionalidade" : null,
+    "pelicula" : null
+  } ]
+}, {
+  "idPelicula" : null,
+  "titulo" : "Pelicula 1",
+  "xenero" : null,
+  "ano" : 2025,
+  "actores" : [ {
+    "idActor" : 1,
+    "nome" : "Actor 1",
+    "apelidos" : "Apellido 1",
+    "nacionalidade" : null,
+    "pelicula" : null
+  } ]
+} ]
